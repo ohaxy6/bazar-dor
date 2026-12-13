@@ -1,0 +1,35 @@
+name: Update daily prices
+
+on:
+  schedule:
+    # 14:00 and 19:00 Asia/Dhaka (UTC+6), after official updates
+    - cron: "0 8 * * *"
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install requests
+      - name: Fetch prices from DAM
+        run: python fetcher/fetch_prices.py
+      - name: Commit updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/prices.json data/history.json
+          if git diff --cached --quiet; then
+            echo "No data changes"
+          else
+            git commit -m "Update prices $(date -u +%F)"
+            git push
+          fi
