@@ -5,7 +5,7 @@
  "source_url": "https://market.dam.gov.bd/larger_district_retail_price_report",
  "fetched_at": "2026-12-13T18:01:26.945505+06:00",
  "status": "no_district_data",
- "note": "DAM-এর জেলাভিত্তিক রিপোর্টে এখনো দাম পাওয়া যাচ্ছে না; জাতীয় গড় দাম দেখানো হচ্ছে।",
+ "note": "DAM-এর জেলাভিত্তিক রিপোর্ট এখনো খালি।",
  "areas": [
   {
    "name": "ঢাকা",

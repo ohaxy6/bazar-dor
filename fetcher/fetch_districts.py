@@ -195,7 +195,7 @@ def main():
         "fetched_at": datetime.now(dhaka).isoformat(),
         "status": "ok" if found else "no_district_data",
         "note": "" if found else
-            "DAM-এর জেলাভিত্তিক রিপোর্টে এখনো দাম পাওয়া যাচ্ছে না; জাতীয় গড় দাম দেখানো হচ্ছে।",
+            "DAM-এর জেলাভিত্তিক রিপোর্ট এখনো খালি।",
         "areas": areas,
     }
     os.makedirs(DATA_DIR, exist_ok=True)
