@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ohaxy6.github.io/bazar-dor/sitemap.xml

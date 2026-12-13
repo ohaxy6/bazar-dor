@@ -1,0 +1,331 @@
+{
+ "date": "2026-12-13",
+ "source": "কৃষি বিপণন অধিদপ্তর (DAM)",
+ "source_note": "জেলা সদর বাজারের খুচরা দর",
+ "source_url": "https://market.dam.gov.bd/larger_district_retail_price_report",
+ "fetched_at": "2026-12-13T18:01:26.945505+06:00",
+ "status": "no_district_data",
+ "note": "DAM-এর জেলাভিত্তিক রিপোর্টে এখনো দাম পাওয়া যাচ্ছে না; জাতীয় গড় দাম দেখানো হচ্ছে।",
+ "areas": [
+  {
+   "name": "ঢাকা",
+   "division": "ঢাকা",
+   "items": []
+  },
+  {
+   "name": "গাজীপুর",
+   "division": "ঢাকা",
+   "items": []
+  },
+  {
+   "name": "নারায়ণগঞ্জ",
+   "division": "ঢাকা",
+   "items": []
+  },
+  {
+   "name": "টাঙ্গাইল",
+   "division": "ঢাকা",
+   "items": []
+  },
+  {
+   "name": "কিশোরগঞ্জ",
+   "division": "ঢাকা",
+   "items": []
+  },
+  {
+   "name": "মানিকগঞ্জ",
+   "division": "ঢাকা",
+   "items": []
+  },
+  {
+   "name": "মুন্সিগঞ্জ",
+   "division": "ঢাকা",
+   "items": []
+  },
+  {
+   "name": "নরসিংদী",
+   "division": "ঢাকা",
+   "items": []
+  },
+  {
+   "name": "ফরিদপুর",
+   "division": "ঢাকা",
+   "items": []
+  },
+  {
+   "name": "গোপালগঞ্জ",
+   "division": "ঢাকা",
+   "items": []
+  },
+  {
+   "name": "মাদারীপুর",
+   "division": "ঢাকা",
+   "items": []
+  },
+  {
+   "name": "রাজবাড়ী",
+   "division": "ঢাকা",
+   "items": []
+  },
+  {
+   "name": "শরীয়তপুর",
+   "division": "ঢাকা",
+   "items": []
+  },
+  {
+   "name": "ময়মনসিংহ",
+   "division": "ময়মনসিংহ",
+   "items": []
+  },
+  {
+   "name": "জামালপুর",
+   "division": "ময়মনসিংহ",
+   "items": []
+  },
+  {
+   "name": "নেত্রকোণা",
+   "division": "ময়মনসিংহ",
+   "items": []
+  },
+  {
+   "name": "শেরপুর",
+   "division": "ময়মনসিংহ",
+   "items": []
+  },
+  {
+   "name": "চট্টগ্রাম",
+   "division": "চট্টগ্রাম",
+   "items": []
+  },
+  {
+   "name": "কক্সবাজার",
+   "division": "চট্টগ্রাম",
+   "items": []
+  },
+  {
+   "name": "বান্দরবান",
+   "division": "চট্টগ্রাম",
+   "items": []
+  },
+  {
+   "name": "খাগড়াছড়ি",
+   "division": "চট্টগ্রাম",
+   "items": []
+  },
+  {
+   "name": "রাঙ্গামাটি",
+   "division": "চট্টগ্রাম",
+   "items": []
+  },
+  {
+   "name": "ফেনী",
+   "division": "চট্টগ্রাম",
+   "items": []
+  },
+  {
+   "name": "নোয়াখালী",
+   "division": "চট্টগ্রাম",
+   "items": []
+  },
+  {
+   "name": "লক্ষ্মীপুর",
+   "division": "চট্টগ্রাম",
+   "items": []
+  },
+  {
+   "name": "চাঁদপুর",
+   "division": "চট্টগ্রাম",
+   "items": []
+  },
+  {
+   "name": "কুমিল্লা",
+   "division": "চট্টগ্রাম",
+   "items": []
+  },
+  {
+   "name": "ব্রাহ্মণবাড়িয়া",
+   "division": "চট্টগ্রাম",
+   "items": []
+  },
+  {
+   "name": "রাজশাহী",
+   "division": "রাজশাহী",
+   "items": []
+  },
+  {
+   "name": "বগুড়া",
+   "division": "রাজশাহী",
+   "items": []
+  },
+  {
+   "name": "জয়পুরহাট",
+   "division": "রাজশাহী",
+   "items": []
+  },
+  {
+   "name": "নওগাঁ",
+   "division": "রাজশাহী",
+   "items": []
+  },
+  {
+   "name": "নাটোর",
+   "division": "রাজশাহী",
+   "items": []
+  },
+  {
+   "name": "চাঁপাইনবাবগঞ্জ",
+   "division": "রাজশাহী",
+   "items": []
+  },
+  {
+   "name": "পাবনা",
+   "division": "রাজশাহী",
+   "items": []
+  },
+  {
+   "name": "সিরাজগঞ্জ",
+   "division": "রাজশাহী",
+   "items": []
+  },
+  {
+   "name": "খুলনা",
+   "division": "খুলনা",
+   "items": []
+  },
+  {
+   "name": "বাগেরহাট",
+   "division": "খুলনা",
+   "items": []
+  },
+  {
+   "name": "চুয়াডাঙ্গা",
+   "division": "খুলনা",
+   "items": []
+  },
+  {
+   "name": "যশোর",
+   "division": "খুলনা",
+   "items": []
+  },
+  {
+   "name": "ঝিনাইদহ",
+   "division": "খুলনা",
+   "items": []
+  },
+  {
+   "name": "কুষ্টিয়া",
+   "division": "খুলনা",
+   "items": []
+  },
+  {
+   "name": "মাগুরা",
+   "division": "খুলনা",
+   "items": []
+  },
+  {
+   "name": "মেহেরপুর",
+   "division": "খুলনা",
+   "items": []
+  },
+  {
+   "name": "নড়াইল",
+   "division": "খুলনা",
+   "items": []
+  },
+  {
+   "name": "সাতক্ষীরা",
+   "division": "খুলনা",
+   "items": []
+  },
+  {
+   "name": "বরিশাল",
+   "division": "বরিশাল",
+   "items": []
+  },
+  {
+   "name": "বরগুনা",
+   "division": "বরিশাল",
+   "items": []
+  },
+  {
+   "name": "ভোলা",
+   "division": "বরিশাল",
+   "items": []
+  },
+  {
+   "name": "ঝালকাঠি",
+   "division": "বরিশাল",
+   "items": []
+  },
+  {
+   "name": "পটুয়াখালী",
+   "division": "বরিশাল",
+   "items": []
+  },
+  {
+   "name": "পিরোজপুর",
+   "division": "বরিশাল",
+   "items": []
+  },
+  {
+   "name": "সিলেট",
+   "division": "সিলেট",
+   "items": []
+  },
+  {
+   "name": "হবিগঞ্জ",
+   "division": "সিলেট",
+   "items": []
+  },
+  {
+   "name": "মৌলভীবাজার",
+   "division": "সিলেট",
+   "items": []
+  },
+  {
+   "name": "সুনামগঞ্জ",
+   "division": "সিলেট",
+   "items": []
+  },
+  {
+   "name": "রংপুর",
+   "division": "রংপুর",
+   "items": []
+  },
+  {
+   "name": "দিনাজপুর",
+   "division": "রংপুর",
+   "items": []
+  },
+  {
+   "name": "গাইবান্ধা",
+   "division": "রংপুর",
+   "items": []
+  },
+  {
+   "name": "কুড়িগ্রাম",
+   "division": "রংপুর",
+   "items": []
+  },
+  {
+   "name": "লালমনিরহাট",
+   "division": "রংপুর",
+   "items": []
+  },
+  {
+   "name": "নীলফামারী",
+   "division": "রংপুর",
+   "items": []
+  },
+  {
+   "name": "পঞ্চগড়",
+   "division": "রংপুর",
+   "items": []
+  },
+  {
+   "name": "ঠাকুরগাঁও",
+   "division": "রংপুর",
+   "items": []
+  }
+ ]
+}
